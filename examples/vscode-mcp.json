@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "digicert": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/digicert"
+    },
+    "fastly": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/fastly"
+    },
+    "split-harness": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/split-harness"
+    }
+  }
+}
