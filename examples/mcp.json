@@ -3,14 +3,14 @@
     "universalmcp": {
       "url": "https://api.universalmcp.app/mcp"
     },
-    "digicert": {
-      "url": "https://api.universalmcp.app/mcp/digicert"
+    "okta": {
+      "url": "https://api.universalmcp.app/mcp/okta"
     },
     "fastly": {
       "url": "https://api.universalmcp.app/mcp/fastly"
     },
-    "split-harness": {
-      "url": "https://api.universalmcp.app/mcp/split-harness"
+    "vanta": {
+      "url": "https://api.universalmcp.app/mcp/vanta"
     }
   }
 }

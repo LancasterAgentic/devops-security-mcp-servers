@@ -4,17 +4,17 @@
       "type": "http",
       "url": "https://api.universalmcp.app/mcp"
     },
-    "digicert": {
+    "okta": {
       "type": "http",
-      "url": "https://api.universalmcp.app/mcp/digicert"
+      "url": "https://api.universalmcp.app/mcp/okta"
     },
     "fastly": {
       "type": "http",
       "url": "https://api.universalmcp.app/mcp/fastly"
     },
-    "split-harness": {
+    "vanta": {
       "type": "http",
-      "url": "https://api.universalmcp.app/mcp/split-harness"
+      "url": "https://api.universalmcp.app/mcp/vanta"
     }
   }
 }
