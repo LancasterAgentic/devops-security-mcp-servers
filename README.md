@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse DevOps & IT Security by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/devops-security/](https://lancasteragentic.github.io/devops-security/) and live at [https://universalmcp.app/category/devops-and-it-security](https://universalmcp.app/category/devops-and-it-security):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Git, CI/CD Pipelines & Release Engineering](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/industries/ci-cd-source-control-mcp-servers.md)** | 554 | [Docs Page](https://lancasteragentic.github.io/devops-security/ci-cd-source-control/) |
+| **[Cloud Infrastructure, Kubernetes & IaC](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/industries/cloud-infrastructure-iac-mcp-servers.md)** | 1,720 | [Docs Page](https://lancasteragentic.github.io/devops-security/cloud-infrastructure-iac/) |
+| **[Observability, APM, Logs & Error Tracking](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/industries/observability-apm-logging-mcp-servers.md)** | 753 | [Docs Page](https://lancasteragentic.github.io/devops-security/observability-apm-logging/) |
+| **[SIEM, SOC, EDR & Threat Detection](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/industries/siem-soc-threat-detection-mcp-servers.md)** | 616 | [Docs Page](https://lancasteragentic.github.io/devops-security/siem-soc-threat-detection/) |
+| **[Identity, SSO, PAM & Zero-Trust Access (IAM)](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/industries/identity-access-iam-sso-mcp-servers.md)** | 681 | [Docs Page](https://lancasteragentic.github.io/devops-security/identity-access-iam-sso/) |
+| **[Vulnerability Management, AppSec & SBOM](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/industries/vulnerability-appsec-scanning-mcp-servers.md)** | 241 | [Docs Page](https://lancasteragentic.github.io/devops-security/vulnerability-appsec-scanning/) |
+| **[Databases, Postgres, MySQL, Redis & Backups](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/industries/databases-data-stores-mcp-servers.md)** | 1,453 | [Docs Page](https://lancasteragentic.github.io/devops-security/databases-data-stores/) |
+| **[On-Call Scheduling & DevOps Incident Response](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/industries/incident-oncall-alerting-mcp-servers.md)** | 203 | [Docs Page](https://lancasteragentic.github.io/devops-security/incident-oncall-alerting/) |
+| **[Endpoint MDM, Device Fleet & IT Asset Ops](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/industries/endpoint-mdm-it-ops-mcp-servers.md)** | 168 | [Docs Page](https://lancasteragentic.github.io/devops-security/endpoint-mdm-it-ops/) |
+| **[Secrets Management, Vaults & Certificates](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/industries/secrets-key-management-mcp-servers.md)** | 247 | [Docs Page](https://lancasteragentic.github.io/devops-security/secrets-key-management/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured DevOps & IT Security Software Integrations
 
 | Software | Category | Description | Connect |
