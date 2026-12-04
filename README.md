@@ -1,19 +1,19 @@
-# DevOps & IT Security MCP Servers for ChatGPT, Claude & Gemini (7,600 Software Tools)
+# DevOps & IT Security MCP Servers for ChatGPT, Claude & Gemini (11,067 Software Tools)
 
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/LICENSE)
 
-Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **7,600 cloud infrastructure, CI/CD, observability, IAM, cybersecurity, and developer tools** over stateless remote Streamable HTTP MCP.
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **11,067 cloud infrastructure, CI/CD, observability, IAM, cybersecurity, and developer tools** over stateless remote Streamable HTTP MCP.
 
-Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,607** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,877** clean deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Catalog (120,607 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Website & Full Catalog (167,877 Tools):** [https://universalmcp.app](https://universalmcp.app)
 - **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
-- **Machine-Readable Catalog:** [`catalog.json`](./catalog.json)
+- **Machine-Readable Catalog:** [`catalog.json`](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/catalog.json)
 - **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
 
 ---
@@ -40,43 +40,58 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,60
 
 ---
 
-## Browse All 7,600 DevOps & IT Security MCP Servers (31 Shards)
+## Browse All 11,067 DevOps & IT Security MCP Servers (46 Shards)
 
-Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](./stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints without truncation:
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints via crawlable `/blob/main/` links without truncation:
 
 | Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
 |---|---:|---|---:|---|
-| **Part 001** | 246 | `0security` to `AirSQLite` | 60.1 KB | [Browse 246 Tools](./stacks/part-001.md) |
-| **Part 002** | 245 | `Airweave` to `Arsen MCP` | 60.1 KB | [Browse 245 Tools](./stacks/part-002.md) |
-| **Part 003** | 246 | `Arsminal` to `Beedle` | 60.1 KB | [Browse 246 Tools](./stacks/part-003.md) |
-| **Part 004** | 247 | `BeeIT` to `Calcish` | 60.0 KB | [Browse 247 Tools](./stacks/part-004.md) |
-| **Part 005** | 245 | `CalcKernel (CK)` to `Clophi` | 60.2 KB | [Browse 245 Tools](./stacks/part-005.md) |
-| **Part 006** | 242 | `Closad` to `CookLeads` | 60.1 KB | [Browse 242 Tools](./stacks/part-006.md) |
-| **Part 007** | 247 | `Coolify` to `datamitsu` | 60.1 KB | [Browse 247 Tools](./stacks/part-007.md) |
-| **Part 008** | 247 | `Datangle` to `DMARKOFF` | 60.0 KB | [Browse 247 Tools](./stacks/part-008.md) |
-| **Part 009** | 245 | `DMLA` to `EmilyUI` | 60.0 KB | [Browse 245 Tools](./stacks/part-009.md) |
-| **Part 010** | 246 | `emissaoja` to `Firecrawl` | 60.1 KB | [Browse 246 Tools](./stacks/part-010.md) |
-| **Part 011** | 248 | `Firefly Rentals` to `GHOSTCREW` | 60.2 KB | [Browse 248 Tools](./stacks/part-011.md) |
-| **Part 012** | 250 | `GhostVolt` to `Hermes SEG` | 60.0 KB | [Browse 250 Tools](./stacks/part-012.md) |
-| **Part 013** | 245 | `HeroCode AI` to `InfrOS` | 60.2 KB | [Browse 245 Tools](./stacks/part-013.md) |
-| **Part 014** | 248 | `Ingres` to `k8gb` | 60.2 KB | [Browse 248 Tools](./stacks/part-014.md) |
-| **Part 015** | 252 | `K8sGPT` to `Languine` | 60.0 KB | [Browse 252 Tools](./stacks/part-015.md) |
-| **Part 016** | 246 | `LanSip Tecnologia` to `Maestro MCP` | 60.2 KB | [Browse 246 Tools](./stacks/part-016.md) |
-| **Part 017** | 244 | `Magen` to `Mobile FIRST` | 60.0 KB | [Browse 244 Tools](./stacks/part-017.md) |
-| **Part 018** | 249 | `Mobile Inspection Apps` to `Next.js` | 60.2 KB | [Browse 249 Tools](./stacks/part-018.md) |
-| **Part 019** | 248 | `Nextbunny` to `OpenChoreo` | 60.0 KB | [Browse 248 Tools](./stacks/part-019.md) |
-| **Part 020** | 246 | `OpenCms` to `PETE Learning` | 60.0 KB | [Browse 246 Tools](./stacks/part-020.md) |
-| **Part 021** | 248 | `Petition.ai` to `Private: BioCatch-Behavioral Biometrics` | 60.1 KB | [Browse 248 Tools](./stacks/part-021.md) |
-| **Part 022** | 249 | `PrivJs Marketplace` to `Razorops` | 60.2 KB | [Browse 249 Tools](./stacks/part-022.md) |
-| **Part 023** | 247 | `RazorSQL` to `rvp.dev` | 60.0 KB | [Browse 247 Tools](./stacks/part-023.md) |
-| **Part 024** | 244 | `RxDB` to `Sequin` | 60.1 KB | [Browse 244 Tools](./stacks/part-024.md) |
-| **Part 025** | 245 | `Serenade` to `So Arquivos` | 60.0 KB | [Browse 245 Tools](./stacks/part-025.md) |
-| **Part 026** | 246 | `Sobek Stream` to `Stratospherix` | 60.0 KB | [Browse 246 Tools](./stacks/part-026.md) |
-| **Part 027** | 247 | `Streambox` to `Terragrunt` | 60.0 KB | [Browse 247 Tools](./stacks/part-027.md) |
-| **Part 028** | 245 | `Terse` to `Twidget` | 60.2 KB | [Browse 245 Tools](./stacks/part-028.md) |
-| **Part 029** | 247 | `Twilee` to `Viblyne` | 60.1 KB | [Browse 247 Tools](./stacks/part-029.md) |
-| **Part 030** | 249 | `Vicasso` to `Wolf Labs` | 60.0 KB | [Browse 249 Tools](./stacks/part-030.md) |
-| **Part 031** | 201 | `WonderCMS` to `Zyx Code` | 48.8 KB | [Browse 201 Tools](./stacks/part-031.md) |
+| **Part 001** | 245 | `..` to `agent-bundle` | 59.8 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-001.md) |
+| **Part 002** | 241 | `Agentation` to `AMZScout` | 60.1 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-002.md) |
+| **Part 003** | 246 | `Anahita` to `Artelo` | 60.2 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-003.md) |
+| **Part 004** | 243 | `Artemis Security` to `B.EST Solutions` | 60.1 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-004.md) |
+| **Part 005** | 245 | `B2.Labs` to `Blotout` | 60.1 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-005.md) |
+| **Part 006** | 243 | `Blotwise` to `Caliber` | 60.2 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-006.md) |
+| **Part 007** | 241 | `Calico Cloud` to `Chorilo` | 60.1 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-007.md) |
+| **Part 008** | 243 | `ChromaFlow` to `Codeforless` | 60.0 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-008.md) |
+| **Part 009** | 241 | `CodeGate` to `Corgy` | 60.2 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-009.md) |
+| **Part 010** | 238 | `Cornerstone Software Solutions` to `Cybsis 2.0` | 60.1 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-010.md) |
+| **Part 011** | 248 | `CyCAT Cybersecurity Resource Catalogue` to `dekube` | 60.2 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-011.md) |
+| **Part 012** | 244 | `Delacroy` to `DockStats` | 60.2 KB | [Browse 244 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-012.md) |
+| **Part 013** | 243 | `Docmancer` to `edjufy` | 60.1 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-013.md) |
+| **Part 014** | 244 | `Edka` to `Expel MDR` | 60.2 KB | [Browse 244 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-014.md) |
+| **Part 015** | 245 | `Expert` to `FlightMemory Backup` | 60.2 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-015.md) |
+| **Part 016** | 244 | `Flintable` to `Garden` | 60.0 KB | [Browse 244 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-016.md) |
+| **Part 017** | 247 | `GARDY Technologies` to `Graphlit` | 60.2 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-017.md) |
+| **Part 018** | 246 | `GraphNode Tech` to `Holonomic` | 60.2 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-018.md) |
+| **Part 019** | 243 | `HOLOPLOT` to `ImmuneFiles` | 60.2 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-019.md) |
+| **Part 020** | 243 | `Immutable.js` to `IRONSCALES Email Security Platform` | 60.2 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-020.md) |
+| **Part 021** | 248 | `IronShift` to `KaTeX` | 60.1 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-021.md) |
+| **Part 022** | 250 | `Katta` to `KuzuDB` | 60.1 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-022.md) |
+| **Part 023** | 245 | `Kvendra Cloud` to `Little Apps` | 60.2 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-023.md) |
+| **Part 024** | 244 | `Littlefish Software` to `MantisGrid Cloud` | 60.1 KB | [Browse 244 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-024.md) |
+| **Part 025** | 244 | `Mantodea Technologies` to `Mingo` | 60.2 KB | [Browse 244 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-025.md) |
+| **Part 026** | 247 | `Minha Associação` to `MyPassion.AI Passion Quiz` | 60.2 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-026.md) |
+| **Part 027** | 247 | `myRepono` to `NoFlo` | 60.2 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-027.md) |
+| **Part 028** | 247 | `NoFly` to `onisystem` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-028.md) |
+| **Part 029** | 244 | `Online Image Compressor` to `Parrot Security` | 60.1 KB | [Browse 244 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-029.md) |
+| **Part 030** | 246 | `Parseable` to `PioneerRx` | 60.2 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-030.md) |
+| **Part 031** | 244 | `PipeCD` to `ProcessOn` | 60.2 KB | [Browse 244 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-031.md) |
+| **Part 032** | 245 | `ProcessOne` to `QuickInfra` | 60.2 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-032.md) |
+| **Part 033** | 247 | `QuickLaunch Identity` to `Rendlet PDF API` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-033.md) |
+| **Part 034** | 245 | `Rendley` to `SafeOps` | 60.2 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-034.md) |
+| **Part 035** | 242 | `SafeOrStolen` to `SendToAI` | 60.1 KB | [Browse 242 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-035.md) |
+| **Part 036** | 243 | `Sendzovo` to `SimpleConsign (by Traxia)` | 60.0 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-036.md) |
+| **Part 037** | 241 | `SimpleLocalize` to `Spacetime` | 60.0 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-037.md) |
+| **Part 038** | 245 | `SPAMBEE` to `StorieAI` | 60.2 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-038.md) |
+| **Part 039** | 246 | `Stormkit` to `Tartan` | 60.1 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-039.md) |
+| **Part 040** | 243 | `TaruTek` to `Thulius` | 60.1 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-040.md) |
+| **Part 041** | 245 | `Thymeleaf` to `Turborepo` | 60.0 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-041.md) |
+| **Part 042** | 245 | `Turf.js` to `Veeracloud Antivirus` | 60.1 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-042.md) |
+| **Part 043** | 246 | `Veertu` to `Vortex` | 60.2 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-043.md) |
+| **Part 044** | 247 | `VORXOC` to `Work Items` | 60.1 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-044.md) |
+| **Part 045** | 248 | `Work Type Focus` to `Zevynta Labs` | 60.1 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-045.md) |
+| **Part 046** | 60 | `ZHY Interactive` to `🚀 AlbertoTech` | 16.0 KB | [Browse 60 Tools](https://github.com/LancasterAgentic/devops-security-mcp-servers/blob/main/stacks/part-046.md) |
 
 ---
 
