@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "okta": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/okta"
+    },
+    "fastly": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/fastly"
+    },
+    "vanta": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/vanta"
+    }
+  }
+}
